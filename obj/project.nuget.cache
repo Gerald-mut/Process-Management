@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "Crx12neWBu0=",
+  "success": true,
+  "projectFilePath": "C:\\D\\Projects\\ProcessMonitor\\ProcessMonitor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gerald\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\Gerald\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Gerald\\.nuget\\packages\\system.configuration.configurationmanager\\9.0.10\\system.configuration.configurationmanager.9.0.10.nupkg.sha512",
+    "C:\\Users\\Gerald\\.nuget\\packages\\system.diagnostics.eventlog\\9.0.10\\system.diagnostics.eventlog.9.0.10.nupkg.sha512",
+    "C:\\Users\\Gerald\\.nuget\\packages\\system.diagnostics.performancecounter\\9.0.10\\system.diagnostics.performancecounter.9.0.10.nupkg.sha512",
+    "C:\\Users\\Gerald\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.10\\system.security.cryptography.protecteddata.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
